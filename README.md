@@ -32,6 +32,40 @@ A desktop banking application built with Java Swing and MySQL database connectiv
 - **Database**: MySQL 5.1.33 (compatible with older versions)
 - **Database Driver**: MySQL Connector/J 5.1.49 (optimized for MySQL 5.1.x)
 
+## 📁 Project Structure
+```
+banking-system-java-mysql/
+├── src/                              # Source code directory
+│   ├── Main.java                     # Application entry point & main menu
+│   ├── DBConnection.java             # Database connectivity & connection management
+│   ├── AdminLogin.java               # Admin authentication interface
+│   ├── AdminDashboard.java           # Admin management dashboard (tabs interface)
+│   ├── UserLogin.java                # User authentication & login interface
+│   ├── UserRegistration.java         # New user registration form
+│   ├── UserDashboard.java            # User banking operations interface
+│   ├── Transaction.java              # Transaction processing & database operations
+│   ├── Loan.java                     # Loan management & approval logic
+│   └── DemoDBConnection.java         # Demo database connection (alternative)
+├── lib/                              # External libraries
+│   └── mysql-connector-java-5.1.49.jar  # MySQL JDBC driver (compatible with 5.1.x)
+├── database_setup.sql                # Main database schema & table creation
+├── fix_mysql_auth.sql               # MySQL authentication fix script
+├── setup_database.bat               # Interactive database setup guide
+├── run.bat                          # Compile & run application script
+├── MYSQL_SETUP_GUIDE.md            # Comprehensive database setup guide
+├── MYSQL_TROUBLESHOOTING.md        # Common issues & solutions
+├── README.md                        # Project documentation (this file)
+└── .gitignore                       # Git ignore rules
+```
+
+### 🏗️ Architecture Overview
+- **Main.java**: Entry point with main menu (Admin/User login options)
+- **Authentication Layer**: Separate login systems for admin and users
+- **Admin Module**: Complete user management, account approval, loan management
+- **User Module**: Registration, banking operations, loan applications
+- **Database Layer**: JDBC-based MySQL connectivity with transaction support
+- **GUI Layer**: Java Swing components with event-driven architecture
+
 ## Prerequisites
 1. **Java JDK 8 or higher**
 2. **MySQL Server 5.1.33** (or compatible version)
